@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Quiz Application</title>
+
+    <!-- CSS File Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Quiz Container -->
+    <div class="quiz-container">
+
+        <!-- Quiz Header -->
+        <header class="quiz-header">
+            <h1>Interactive Quiz</h1>
+            <p>Test Your Knowledge!</p>
+        </header>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section">
+
+            <!-- Question Number and Progress -->
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <!-- Question Display -->
+            <h2 id="question">Question will appear here</h2>
+
+            <!-- Answer Options -->
+            <div id="answer-options" class="answer-options">
+                <!-- JavaScript will add answer buttons here -->
+            </div>
+
+            <!-- Feedback Message -->
+            <p id="feedback"></p>
+
+            <!-- Quiz Navigation Buttons -->
+            <div class="button-container">
+                <button id="submit-btn">Submit Answer</button>
+                <button id="next-btn" disabled>Next Question</button>
+            </div>
+
+        </section>
+
+        <!-- Results Section (Initially Hidden) -->
+        <section id="result-section" class="hidden">
+
+            <h2>Quiz Completed!</h2>
+
+            <!-- Final Score -->
+            <div class="result-box">
+                <h3>Your Final Score</h3>
+                <p id="final-score">0 / 5</p>
+            </div>
+
+            <!-- Answer Review -->
+            <h3>Answer Summary</h3>
+            <div id="answer-summary"></div>
+
+            <!-- Restart Quiz Button -->
+            <button id="restart-btn">Restart Quiz</button>
+
+        </section>
+
+    </div>
+
+    <!-- JavaScript File Link -->
+    <script src="script.js"></script>
+
+</body>
+</html>
